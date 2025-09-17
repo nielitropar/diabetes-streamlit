@@ -299,7 +299,7 @@ We welcome contributions from the healthcare and developer community!
 ## 📞 **Support & Contact**
 
 ### **Developer Information**
-- **Author**: Lovnish Verma
+- **Author**: NIELIT Chandigarh
 - **Institution**: NIELIT Chandigarh
 - **Email**: Contact via Hugging Face profile
 - **LinkedIn**: [Connect on LinkedIn](https://linkedin.com/in/nielitropar)
@@ -319,7 +319,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ```
 MIT License
 
-Copyright (c) 2024 Lovnish Verma, NIELIT Chandigarh
+Copyright (c) 2024 NIELIT Chandigarh
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -348,8 +348,9 @@ copies or substantial portions of the Software.
 
 ### 🌟 **Star this project if you found it helpful!** 
 
-*Built with ❤️ by Lovnish Verma at NIELIT Chandigarh*
+*Built with ❤️ by NIELIT Chandigarh*
 
 **🔗 [Visit Live Application](https://nielitropar-diabetes.hf.space/) | 📊 [View Analytics](https://huggingface.co/datasets/nielitropar/diabetes-logs)**
+
 
 </div>
